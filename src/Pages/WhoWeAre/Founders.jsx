@@ -84,7 +84,7 @@
 
 
 import React from "react";
-import officeVideo from "../../assets/video/office.mp4"; // ← Add your video file here
+ // ← Add your video file here
 
 const AboutSection = () => {
   return (
@@ -116,7 +116,7 @@ const AboutSection = () => {
         {/* RIGHT SIDE — SINGLE VIDEO (35%) */}
         <div className="xl:w-[40%] lg:w-[40%] md:w-[40%] w-full h-[335px] md:h-[450px] xl:h-[500px] rounded-2xl overflow-hidden shadow-md">
           <video
-            src={officeVideo}
+            src="../../../public/Office.mp4"
             autoPlay
             loop
             muted
