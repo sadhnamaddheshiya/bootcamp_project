@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+body {
+  font-family: 'Poppins';
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  /* background-color: #FFEDD5; */
+  
+}
+
+/* Img aur container responsive */
+img, .container, section {
+  max-width: 100%;
+  overflow-x: hidden;
+  
+}
+* {
+  box-sizing: border-box;
+}
+
+
+@theme {
+  /* Custom breakpoints (like 4K) */
+  --breakpoint-4k: 2560px;
+  --breakpoint-5k: 3840px;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari, Opera */
+}
+
+
+
+
